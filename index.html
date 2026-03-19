@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>Gota Pro V2</title>
+<style>
+body { margin:0; overflow:hidden; background:#000; }
+canvas { display:block; }
+
+.ui-btn {
+  position:absolute;
+  background:rgba(255,255,255,0.2);
+  border-radius:50%;
+  width:60px;height:60px;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:10px;
+}
+
+#feed { left:20px; bottom:140px; }
+#split { left:20px; bottom:70px; }
+#double { left:90px; bottom:140px; }
+#max { left:90px; bottom:70px; }
+
+#zoomIn { right:20px; top:20px; }
+#zoomOut { right:20px; top:90px; }
+
+#joystick {
+ position:absolute;
+ right:30px; bottom:60px;
+ width:100px;height:100px;
+ border-radius:50%;
+ background:rgba(255,255,255,0.1);
+}
+</style>
+</head>
+<body>
+
+<canvas id="game"></canvas>
+
+<div id="feed" class="ui-btn">Feed</div>
+<div id="split" class="ui-btn">Split</div>
+<div id="double" class="ui-btn">2x</div>
+<div id="max" class="ui-btn">256x</div>
+
+<div id="zoomIn" class="ui-btn">+</div>
+<div id="zoomOut" class="ui-btn">-</div>
+
+<div id="joystick"></div>
+
+<script src="game.js"></script>
+</body>
+</html>
